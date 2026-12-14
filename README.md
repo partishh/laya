@@ -6,6 +6,10 @@ Instead of scrolling through standard playlist tables and algorithmic feeds, Lay
 
 ---
 
+**Live App:** https://laya-sigma.vercel.app
+
+---
+
 ## Video Demo
 
 A video demonstration of Laya is available on Google Drive:
